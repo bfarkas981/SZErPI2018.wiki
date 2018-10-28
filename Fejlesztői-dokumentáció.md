@@ -27,6 +27,9 @@ Az adatok kijelzéséhez csatlakoztatni kell egy kijelzőt.
 * A rendszer tartalmazzon 20-50 referencia adatot, 
 * Az adatok nyíltan megtekinthetők legyenek, tehát ne kelljen felhasználóval, jelszóval authentikálni.
 
+## Használati eset
+
+![](https://github.com/bfarkas981/SZErPI2018/blob/master/docs/DrawIO/UseCase.png)
 
 ## Funkcionális terv
 Az alkalmazás funkcionális tervét az alábbi aktívitás diagram mutatja be.
@@ -45,6 +48,3 @@ Az alkalmazás funkcionális tervét az alábbi aktívitás diagram mutatja be.
 
 ![](https://github.com/bfarkas981/SZErPI2018/blob/master/docs/DrawIO/activity_6.png)
 
-#Használati eset
-
-![](https://github.com/bfarkas981/SZErPI2018/blob/master/docs/DrawIO/UseCase.png)
