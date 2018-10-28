@@ -1,5 +1,3 @@
-# Fejlesztői dokumentáció
-
 ## Vízió
 
 ## Üzleti modell
