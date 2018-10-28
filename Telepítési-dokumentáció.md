@@ -15,5 +15,17 @@ Parancssorban futtassa az alábbi parancsokat:
 
 * **sudo pip3 install Adafruit_DHT**
 
+# Apache
+Parancssorban futtassa az alábbi parancsokat:
 
+* **sudo apt-get install apache2 -y**
+
+Alapérelmezetten az telepítő készít egy html fájlt. A raspberry böngészőjében írja be az alábbi url-t: **http://localhost**
+
+Az alábbi felületnek kell megjelennie:
+
+![](https://github.com/bfarkas981/SZErPI2018/blob/master/docs/Images/apache-it-works.png)
+
+Másolja a webes fájlokat a alábbi mappába: **/var/www/html/**
+Az index.html-t törölje le.
 
