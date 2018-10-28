@@ -1,1 +1,0 @@
-Időjárás állomás felhasználói dokumentáció
