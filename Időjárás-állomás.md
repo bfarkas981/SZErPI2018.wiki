@@ -1,3 +1,0 @@
-Felhasználó dokumentáció
-
-Fejlesztői dokumentáció
