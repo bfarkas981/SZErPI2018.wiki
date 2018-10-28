@@ -3,6 +3,8 @@
 
 ## Telepítési modell
 A telepítés optimális esetben 1 szerver és 1 kliens gépet vesz igénybe. A kliens gépen csak egy böngésző telepítése szükséges. Az szerveren fut az alkalmazás, a web szerver és az adatbázis szerver. Ezek a komponensek akár külön eszközre is telepíthetők. A szerver jelen esetben egy raspberry PI 3 eszköz, de akármilyen linux operációs rendszerre telepíthető.
+Az adatok méréséhez csatlakoztatni kell az eszközhöz egy DHT22-es hő- és páratartalom mérőt (pin 22). 
+Az adatok kijelzéséhez csatlakoztatni kell egy kijelzőt.
 
 ![](https://github.com/bfarkas981/SZErPI2018/blob/master/docs/DrawIO/deploy.png)
 
