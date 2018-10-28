@@ -8,6 +8,14 @@ A telepítés optimális esetben 1 szerver és 1 kliens gépet vesz igénybe. A 
 
 ## Követelmények
 ### Funkcionális követelmények
+* Az alkalmazás sd kártyára rögzítse a hőmérséklet és páratartalom adatokat megadatott mintavételezéssel.
+* Az alkalmazás sql adatbázisba rögzítse a hőmérséklet és páratartalom adatokat megadatott mintavételezéssel.
+* A fájlírási és egyéb (pl szenzoros) hibákat a lehető legalaposabban kezelni kell.
+* A mért adatokat Webes felületen lehessen megtekinteni.
+* Twitterre írjon ha a hőmérséklet a -20 - +40*C tartományon kívül van vagy ha a páratartalom a 30%-70% tartományon kívül van.
+* A legutoljára mért adatokat jelenítese meg az eszközhöz csatlakoztatott kijelzőn.
+* Önállóan képes legyen működni, tehát csak a tápegységet kelljen csatlkoztatn. (a raspberry és minden indul is, nem kell egér, billentyűzet, monitor, csak megy)
+
 ### Nem funkcionális követelmények
 * A rendszer ingyenes futtatási környezetben is működjön (esetleg ingyenes fejlesztői).
 * A rendszert futtató szerver gyengébb / olcsóbb típus is lehet, a kliens gép pedig „bármilyen” teljesítményű lehet.
