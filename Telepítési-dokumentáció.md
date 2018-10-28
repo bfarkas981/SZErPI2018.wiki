@@ -28,4 +28,24 @@ Az alábbi felületnek kell megjelennie:
 
 Másolja a webes fájlokat a alábbi mappába: **/var/www/html/**
 Az index.html-t törölje le.
+# MariaDB - Adatbázis telepítése
+Parancssorban futtassa az alábbi parancsokat:
+
+* **sudo apt-get install mariadb-server**
+
+MariaDB konzolban futtassa az alábbi sql parancsokat:
+
+* mysql> mysql> CREATE DATABASE `db1`;
+* mysql> CREATE USER user1 IDENTIFIED BY '';
+* mysql> GRANT ALL privileges ON `db1`.* TO 'user1'@localhost;
+* mysql> CREATE TABLE mensuration(
+   mensuration_id INT NOT NULL AUTO_INCREMENT   
+   sender_id varchar(100),
+   mensuration_TS DATETIME,
+   temperature numeric(12,2) NOT NULL,
+   humidity numeric(12,2) NOT NULL,
+   PRIMARY KEY ( product_id )
+   );
+
+
 
