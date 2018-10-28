@@ -47,4 +47,4 @@ Az alkalmazás funkcionális tervét az alábbi aktívitás diagram mutatja be.
 
 #Használati eset
 
-https://github.com/bfarkas981/SZErPI2018/blob/master/docs/DrawIO/UseCase.png
+![](https://github.com/bfarkas981/SZErPI2018/blob/master/docs/DrawIO/UseCase.png)
