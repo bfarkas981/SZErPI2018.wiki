@@ -8,9 +8,6 @@ Az adatok kijelzéséhez csatlakoztatni kell egy kijelzőt.
 
 ![](https://github.com/bfarkas981/SZErPI2018/blob/master/docs/DrawIO/deploy.png)
 
-
-## Fogalomtár
-
 ## Követelmények
 ### Funkcionális követelmények
 * Az alkalmazás sd kártyára rögzítse a hőmérséklet és páratartalom adatokat megadatott mintavételezéssel.
