@@ -53,7 +53,7 @@ MariaDB konzolban futtassa az alábbi sql parancsokat:
    mensuration_TS DATETIME,
    temperature numeric(12,2) NOT NULL,
    humidity numeric(12,2) NOT NULL,
-   PRIMARY KEY ( product_id )
+   PRIMARY KEY ( mensuration_id )
    );
 
 
