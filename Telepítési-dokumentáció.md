@@ -15,6 +15,11 @@ Parancssorban futtassa az alábbi parancsokat:
 
 * **sudo pip3 install Adafruit_DHT**
 
+# 16×2 LCD Kijelző
+Csatlakoztassa a kijelzőt az alábbiak szerint:
+![](https://github.com/bfarkas981/SZErPI2018/blob/master/docs/Images/lcd16x2.jpg)
+
+
 # Apache
 Parancssorban futtassa az alábbi parancsokat:
 
