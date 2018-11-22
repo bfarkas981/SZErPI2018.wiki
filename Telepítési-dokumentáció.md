@@ -17,7 +17,7 @@ Parancssorban futtassa az alábbi parancsokat:
 
 # 16×2 LCD Kijelző
 A kijelzőt a számítógéppel 8 vezeték köti össze, négy adat (zöld), két vezérlő (sárga) és két tápfeszültség (piros, kék) vezeték.
-![](https://github.com/bfarkas981/SZErPI2018/blob/master/docs/Images/lcd16x2.jpg)
+![](https://github.com/bfarkas981/SZErPI2018/blob/master/docs/Images/lcd16x2_2.jpg)
 
 A kijelzőhöz kapcsolódó járulékos eszközök a 3. lábhoz kapcsolódó kontraszt állító potenciométer középső kivezetése, illetve a háttérvilágítást biztosító LED előtét ellenállása.
 A Pi és a kijelző összekötése táblázatos formában:
