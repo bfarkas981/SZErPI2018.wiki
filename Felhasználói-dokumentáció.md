@@ -21,11 +21,11 @@ A vezeték nélküli kapcsolatok a hálózati ikonon keresztül érhetők el a m
 
 Ne feledje, hogy a Pi 3B +, amely támogatja az 5G protokollt, a vezeték nélküli hálózatok szabályozási okokból le vannak tiltva, amíg az országkódot nem állították be. Az országkód beállításához nyissa meg a Raspberry Pi Configuration alkalmazást a Beállítások menüből, válassza a Localization lehetőséget, és állítsa be a megfelelő kódot.
 
- ![](https://github.com/bfarkas981/SZErPI2018/blob/master/docs/Images/userdocimage002.jpg) 
+ ![](https://github.com/bfarkas981/SZErPI2018/blob/master/docs/Images/userdocimage002.png) 
 
 A jobb oldalon látható ikonok jelzik, hogy a hálózat védett-e vagy sem, és jelzi annak jelerősségét. Kattintson arra a hálózatra, amelyhez csatlakozni szeretne. Ha ez meg van erősítve, a párbeszédpanel megkérdezi a hálózati kulcs megadását:
  
-![](https://github.com/bfarkas981/SZErPI2018/blob/master/docs/Images/userdocimage003.jpg) 
+![](https://github.com/bfarkas981/SZErPI2018/blob/master/docs/Images/userdocimage003.png) 
 
 Adja meg a kulcsot, majd kattintson az OK gombra, majd várjon néhány másodpercet. A hálózati ikon röviden villogni látszik, hogy a kapcsolat létrejött. Ha készen áll, az ikon abbahagyja a villogást és jelzi a jelerősséget.
 
@@ -33,7 +33,7 @@ Adja meg a kulcsot, majd kattintson az OK gombra, majd várjon néhány másodpe
 
 Egyéni igényeknek megfelelően lehetősége van beállítani az LCD panel fényerő és kontrasztjának mértékét a mellékelt fotó segítségéve.
  
-![](https://github.com/bfarkas981/SZErPI2018/blob/master/docs/Images/userdocimage004.jpg) 
+![](https://github.com/bfarkas981/SZErPI2018/blob/master/docs/Images/userdocimage004.png) 
  
 ## Használatbavétel
 
@@ -57,9 +57,9 @@ Amennyiben a hiba még mindig fennáll, forduljon hozzám bizalommal és megoldj
 Azonos hálózathoz csatlakoztatva egyéb eszközről egyszerűen le tudja kérdezni az eddig mért adatokat.
 Csatlakozzon a hálózathoz és a Raspberry Pi IP címét használva már meg is jelennek az adatok:
 
-![](https://github.com/bfarkas981/SZErPI2018/blob/master/docs/Images/userdocimage005.jpg) 
+![](https://github.com/bfarkas981/SZErPI2018/blob/master/docs/Images/userdocimage005.png) 
 
-![](https://github.com/bfarkas981/SZErPI2018/blob/master/docs/Images/userdocimage006.jpg)     
+![](https://github.com/bfarkas981/SZErPI2018/blob/master/docs/Images/userdocimage006.png)     
 
 Köszönjük, hogy a mi termékünket választotta.
 
